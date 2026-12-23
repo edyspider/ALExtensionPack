@@ -1,70 +1,67 @@
 {
-    "name": "alextensionpack",
-    "displayName": "AL Extension Pack",
-    "description": "Extensions for D365BC AL development",
-    "publisher": "EdySpider",
-	"icon": "icon.png",
-    "author": {
-		"name": "EdySpider",
-		"url": "https://github.com/edyspider"
-	},
-    "version": "1.3.0",
-    "license": "MIT",
-    "bugs": {
-		"url": "https://github.com/edyspider/ALExtensionPack/issues"
-	},
-    "engines": {
-        "vscode": "^1.41.0"
-    },
-    "categories": [
-        "Extension Packs"
-    ],
-    "keywords": [
-		"AL",
-		"AL Extensions",
-		"Business Central",
-		"D365BC",
-		"Dynamics NAV"
-	],
-    "extensionPack": [ 
-        "aaron-bond.better-comments", 
-        "andrzejzwierzchowski.al-code-outline", 
-        "BartPermentier.al-toolbox", 
-        "DavidAnson.vscode-markdownlint",
-        "davidfeldhoff.al-codeactions",
-        "docsmsft.docs-markdown",
-        "docsmsft.docs-preview",
-        "docsmsft.docs-yaml",
-        "donjayamanne.githistory", 
-        "edyspider.alstructurecreator",
-        "edyspider.allaunchmanagement",
-        "edyspider.vscodeprojectfoldermanagement",
-        "eamodio.gitlens", 
-        "formulahendry.docker-explorer", 
-        "heaths.vscode-guid",
-        "humao.rest-client", 
-        "jamespearson.al-test-runner", 
-        "martonsagi.al-object-designer", 
-        "ms-azuretools.vscode-docker", 
-        "ms-dynamics-smb.al", 
-        "ms-dynamics-smb.bcpt",
-        "ms-vscode-remote.remote-containers", 
-        "ms-vscode.powershell", 
-        "ms-vscode.vscode-typescript-tslint-plugin", 
-        "ms-vsliveshare.vsliveshare", 
-        "ms-vsts.team", 
-        "nabsolutions.nab-al-tools",
-        "nwallace.createGUID", 
-        "rasmus.al-formatter", 
-        "rasmus.al-var-helper", 
-        "rvanbekkum.xliff-sync", 
-        "vjeko.vjeko-al-objid", 
-        "vscode-icons-team.vscode-icons", 
-        "waldo.crs-al-language-extension", 
-        "wbrakowski.al-navigator"
-    ],
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/edyspider/ALExtensionPack"
-    }
+  "name": "alextensionpack",
+  "displayName": "AL Extension Pack",
+  "description": "Extensions for Dynamics 365 Business Central AL development",
+  "version": "1.4.0",
+  "publisher": "EdySpider",
+  "author": {
+    "name": "EdySpider",
+    "url": "https://github.com/edyspider"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://github.com/edyspider/ALExtensionPack#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edyspider/ALExtensionPack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edyspider/ALExtensionPack/issues"
+  },
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "keywords": [
+    "AL",
+    "AL Extensions",
+    "Business Central",
+    "D365BC",
+    "Dynamics NAV"
+  ],
+  "extensionPack": [
+    "aaron-bond.better-comments",
+    "andrzejzwierzchowski.al-code-outline",
+    "Arthurvdv.alcops",
+    "BartPermentier.al-toolbox",
+    "DavidAnson.vscode-markdownlint",
+    "davidfeldhoff.al-codeactions",
+    "docsmsft.docs-markdown",
+    "docsmsft.docs-preview",
+    "docsmsft.docs-yaml",
+    "donjayamanne.githistory",
+    "eamodio.gitlens",
+    "EdySpider.allaunchmanagement",
+    "EdySpider.alstructurecreator",
+    "EdySpider.vscodeprojectfoldermanagement",
+    "heaths.vscode-guid",
+    "humao.rest-client",
+    "jamespearson.al-test-runner",
+    "martonsagi.al-object-designer",
+    "ms-azuretools.vscode-containers",
+    "ms-dynamics-smb.al",
+    "ms-dynamics-smb.bcpt",
+    "ms-vscode-remote.remote-containers",
+    "ms-vscode.PowerShell",
+    "MS-vsliveshare.vsliveshare",
+    "nabsolutions.nab-al-tools",
+    "rasmus.al-var-helper",
+    "rvanbekkum.xliff-sync",
+    "vjeko.vjeko-al-objid",
+    "vscode-icons-team.vscode-icons",
+    "waldo.crs-al-language-extension",
+    "wbrakowski.al-navigator"
+  ]
 }
